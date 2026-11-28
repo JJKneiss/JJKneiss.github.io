@@ -198,8 +198,6 @@ html { scroll-padding-top: 80px; }
 .work { overflow: hidden; }
 .work-shot { display: block; margin: calc(-1 * var(--space-4)) calc(-1 * var(--space-4)) 0; width: calc(100% + 2 * var(--space-4)); max-width: none; height: auto; aspect-ratio: 800 / 496; object-fit: cover; object-position: top; border-bottom: 1px solid var(--line); }
 .footer .wrap { flex-wrap: wrap; }
-.footer-hire { flex-basis: 100%; font-size: 14px; line-height: 20px; color: var(--ink-muted); }
-.footer-hire a { color: var(--plumb-ink); font-weight: 700; }
 .about-intro { margin-bottom: 0; }
 .about-main .section-head { margin-bottom: var(--space-5); }
 .about-main .about-grid { gap: var(--space-4) var(--space-5); }
