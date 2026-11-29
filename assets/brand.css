@@ -174,7 +174,7 @@ a { color: var(--plumb-ink); text-underline-offset: 4px; }
 .footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3); }
 .footer .brand-word { font-size: 20px; }
 @media (prefers-color-scheme: dark) { .steps .num { color: var(--on-steel); } }
-.grid--tools { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.grid--tools { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
 .brand-word { white-space: nowrap; }
 /* About intro with photo */
 .about-intro { display: grid; grid-template-columns: 1fr 280px; gap: var(--space-6); align-items: start; margin-bottom: var(--space-5); }
@@ -250,3 +250,33 @@ html { scroll-padding-top: 80px; }
 .promise { margin-top: var(--space-5); padding: var(--space-4); border-left: 4px solid var(--plumb); background: var(--paper-raised); border-radius: var(--radius-md); max-width: 720px; }
 .promise-title { font-family: var(--font-display); font-weight: 800; font-size: 20px; line-height: 26px; margin-bottom: var(--space-2); }
 .promise p:not(.promise-title) { color: var(--ink-muted); }
+
+/* Utility replacements for old inline styles */
+.section--last { border-bottom: none; }
+.page-head--last { border-bottom: none; }
+.actions--spaced { margin-top: var(--space-5); }
+.footer a { color: inherit; display: inline-block; padding: 12px 0; }
+
+/* Bigger tap targets on nav links */
+.nav-links a { display: inline-block; padding: 12px 0; }
+
+/* "Call or text" link: phones only */
+.nav-call { display: none; }
+@media (max-width: 760px) {
+  .nav-call { display: list-item; margin-left: auto; }
+  .nav-call a { color: var(--plumb-ink); }
+}
+@media (max-width: 420px) { .nav-links { gap: var(--space-3); } .nav-links a { font-size: 14px; } }
+
+/* Footer: stack tagline under the name on phones */
+@media (max-width: 600px) {
+  .footer .brand { flex-direction: column; align-items: flex-start; gap: var(--space-1); }
+  .footer .brand-by { margin-left: 0; line-height: 20px; }
+}
+
+/* FAQ */
+.faq { max-width: 720px; border-top: 1px solid var(--line); }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { cursor: pointer; padding: var(--space-3) 0; font-weight: 700; font-size: 18px; line-height: 26px; list-style-position: inside; }
+.faq summary:hover { color: var(--plumb-ink); }
+.faq details p { color: var(--ink-muted); padding: 0 0 var(--space-3); }
