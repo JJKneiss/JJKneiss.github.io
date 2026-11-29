@@ -16,11 +16,17 @@ Source for https://jamiekneiss.com/, the site for Jamie Kneiss Web Studio (web d
 | `case-studies.html` | Three client case studies |
 | `projects.html` | Side projects (linked from the footer) |
 | `thanks.html` | Contact form redirect target (noindex) |
+| `404.html` | Not-found page (noindex) |
 | Tool pages (`tech-audit.html`, `round-timer.html`, etc.) | Standalone JavaScript side projects, marked noindex |
 
 ## Deploying
 
-GitHub Pages serves the `master` branch at the custom domain in `CNAME` (jamiekneiss.com). Push to `master` and the site updates in a minute or two.
+Hosted on Cloudflare Pages, connected to this repo. Pushing to `master` deploys to jamiekneiss.com in about a minute. Every other branch gets its own preview URL on `*.pages.dev` (kept out of search by `_headers`).
+
+- Build command: none. Output directory: `/`.
+- `_headers` sets security headers (HSTS, CSP with `frame-ancestors`, and so on) and font caching. The `<meta>` CSP tags in each page stay as a fallback.
+- `404.html` is served for unknown paths.
+- Cloudflare serves pages without `.html` (`/case-studies`), so canonicals and the sitemap use that form.
 
 ## Things to update together
 
