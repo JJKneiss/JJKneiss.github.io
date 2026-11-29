@@ -1,6 +1,6 @@
 # Jamie Kneiss Web Studio
 
-Source for https://jjkneiss.github.io/, the site for Jamie Kneiss Web Studio (web design for Pittsburgh small businesses and trades).
+Source for https://jamiekneiss.com/, the site for Jamie Kneiss Web Studio (web design for Pittsburgh small businesses and trades).
 
 ## How it's built
 
@@ -20,7 +20,7 @@ Source for https://jjkneiss.github.io/, the site for Jamie Kneiss Web Studio (we
 
 ## Deploying
 
-GitHub Pages serves the `master` branch. Push to `master` and the site updates in a minute or two.
+GitHub Pages serves the `master` branch at the custom domain in `CNAME` (jamiekneiss.com). Push to `master` and the site updates in a minute or two.
 
 ## Things to update together
 
